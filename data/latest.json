@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:38:39Z",
+ "updated": "2026-12-03T12:45:22Z",
  "rates": [
   {
    "date": "2026-06-17",
@@ -548,6 +548,10 @@
   {
    "date": "2026-12-02",
    "rate": 6.677
+  },
+  {
+   "date": "2026-12-03",
+   "rate": 6.676
   }
  ],
  "fxd": [
@@ -1144,6 +1148,60 @@
    "date": "2026-12-02",
    "rate": 0.1639,
    "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
+  },
+  {
+   "cur": "ARS",
+   "date": "2026-12-03",
+   "rate": 0.0041,
+   "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
+  },
+  {
+   "cur": "AUD",
+   "date": "2026-12-03",
+   "rate": 4.4254,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "BOB",
+   "date": "2026-12-03",
+   "rate": 0.5598,
+   "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
+  },
+  {
+   "cur": "BRL",
+   "date": "2026-12-03",
+   "rate": 1.1942,
+   "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
+  },
+  {
+   "cur": "CAD",
+   "date": "2026-12-03",
+   "rate": 4.6896,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "EUR",
+   "date": "2026-12-03",
+   "rate": 7.2417,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "GBP",
+   "date": "2026-12-03",
+   "rate": 8.6845,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "NZD",
+   "date": "2026-12-03",
+   "rate": 3.6127,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "UYU",
+   "date": "2026-12-03",
+   "rate": 0.1635,
+   "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
   }
  ],
  "live": [
@@ -1718,13 +1776,65 @@
    "fx": "",
    "source": "CEPEA/ESALQ 圣保罗肥牛指标",
    "note": "R$/@；按雷亚尔录入，程序用当天雷亚尔汇率换算"
+  },
+  {
+   "key": "BR-CEPEA-20261202",
+   "date": "2026-12-02",
+   "country": "巴西",
+   "species": "牛",
+   "kind": "胴体",
+   "price": "397.80",
+   "cur": "BRL",
+   "unit": "阿罗瓦(15kg)",
+   "fx": "",
+   "source": "CEPEA/ESALQ 圣保罗肥牛指标",
+   "note": "R$/@；按雷亚尔录入，程序用当天雷亚尔汇率换算"
+  },
+  {
+   "key": "AU-EYCI-20261203",
+   "date": "2026-12-03",
+   "country": "澳大利亚",
+   "species": "牛",
+   "kind": "胴体",
+   "price": "10.7446",
+   "cur": "AUD",
+   "unit": "公斤",
+   "fx": "",
+   "source": "MLA 东部青年牛指标 EYCI",
+   "note": "1074.46 澳分/公斤"
+  },
+  {
+   "key": "AU-HEAVY-20261203",
+   "date": "2026-12-03",
+   "country": "澳大利亚",
+   "species": "羊",
+   "kind": "胴体",
+   "price": "11.4243",
+   "cur": "AUD",
+   "unit": "公斤",
+   "fx": "",
+   "source": "MLA 重羔羊指标",
+   "note": "1142.43 澳分/公斤"
+  },
+  {
+   "key": "AU-MUTTON-20261203",
+   "date": "2026-12-03",
+   "country": "澳大利亚",
+   "species": "羊",
+   "kind": "胴体",
+   "price": "8.8657",
+   "cur": "AUD",
+   "unit": "公斤",
+   "fx": "",
+   "source": "MLA 全国成年羊(Mutton)指标",
+   "note": "886.57 澳分/公斤"
   }
  ],
  "log": [
   "中行牌价：取到 AUD,CAD,EUR,GBP,NZD,USD",
   "补充币种(市场中间价)：BRL,ARS,UYU,BOB",
-  "CEPEA：最新 2026-12-01 R$397.50（共录入 15 行）",
-  "澳洲指标：2026-11-26 {'EYCI': 1052.37, 'NYCI': 556.02, 'LIGHT': 1145.2, 'HEAVY': 1139.45, 'MUTTON': 887.62}（https://pulse.auctionsplus.com.au/market-commentary/indicators-eyci-lifts-as-restocker-steers-and-merino-lambs-surge）",
+  "CEPEA：最新 2026-12-02 R$397.80（共录入 15 行）",
+  "澳洲指标：2026-12-03 {'EYCI': 1074.46, 'HEAVY': 1142.43, 'MUTTON': 886.57}（https://pulse.auctionsplus.com.au/market-commentary/indicators-eyci-climbs-past-1070c-as-restocker-lamb-prices-jump）",
   "MLA接口 /swagger/v1/swagger.json：失败 HTTP Error 403: Forbidden",
   "MLA接口 /swagger.json：失败 HTTP Error 403: Forbidden",
   "MLA接口 /openapi.json：失败 HTTP Error 403: Forbidden",
