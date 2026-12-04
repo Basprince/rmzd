@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:45:22Z",
+ "updated": "2026-12-04T11:25:22Z",
  "rates": [
   {
    "date": "2026-06-17",
@@ -552,6 +552,10 @@
   {
    "date": "2026-12-03",
    "rate": 6.676
+  },
+  {
+   "date": "2026-12-04",
+   "rate": 6.6861
   }
  ],
  "fxd": [
@@ -1202,6 +1206,60 @@
    "date": "2026-12-03",
    "rate": 0.1635,
    "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
+  },
+  {
+   "cur": "ARS",
+   "date": "2026-12-04",
+   "rate": 0.0041,
+   "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
+  },
+  {
+   "cur": "AUD",
+   "date": "2026-12-04",
+   "rate": 4.3993,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "BOB",
+   "date": "2026-12-04",
+   "rate": 0.559,
+   "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
+  },
+  {
+   "cur": "BRL",
+   "date": "2026-12-04",
+   "rate": 1.1882,
+   "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
+  },
+  {
+   "cur": "CAD",
+   "date": "2026-12-04",
+   "rate": 4.6898,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "EUR",
+   "date": "2026-12-04",
+   "rate": 7.2286,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "GBP",
+   "date": "2026-12-04",
+   "rate": 8.663,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "NZD",
+   "date": "2026-12-04",
+   "rate": 3.5955,
+   "src": "中行现汇卖出"
+  },
+  {
+   "cur": "UYU",
+   "date": "2026-12-04",
+   "rate": 0.1633,
+   "src": "市场中间价(open.er-api.com)，不是中行现汇卖出价"
   }
  ],
  "live": [
@@ -1828,12 +1886,25 @@
    "fx": "",
    "source": "MLA 全国成年羊(Mutton)指标",
    "note": "886.57 澳分/公斤"
+  },
+  {
+   "key": "BR-CEPEA-20261203",
+   "date": "2026-12-03",
+   "country": "巴西",
+   "species": "牛",
+   "kind": "胴体",
+   "price": "397.70",
+   "cur": "BRL",
+   "unit": "阿罗瓦(15kg)",
+   "fx": "",
+   "source": "CEPEA/ESALQ 圣保罗肥牛指标",
+   "note": "R$/@；按雷亚尔录入，程序用当天雷亚尔汇率换算"
   }
  ],
  "log": [
   "中行牌价：取到 AUD,CAD,EUR,GBP,NZD,USD",
   "补充币种(市场中间价)：BRL,ARS,UYU,BOB",
-  "CEPEA：最新 2026-12-02 R$397.80（共录入 15 行）",
+  "CEPEA：最新 2026-12-03 R$397.70（共录入 15 行）",
   "澳洲指标：2026-12-03 {'EYCI': 1074.46, 'HEAVY': 1142.43, 'MUTTON': 886.57}（https://pulse.auctionsplus.com.au/market-commentary/indicators-eyci-climbs-past-1070c-as-restocker-lamb-prices-jump）",
   "MLA接口 /swagger/v1/swagger.json：失败 HTTP Error 403: Forbidden",
   "MLA接口 /swagger.json：失败 HTTP Error 403: Forbidden",
